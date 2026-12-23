@@ -1,0 +1,6 @@
+agent,episodes,avg_total_reward,avg_final_growth,avg_final_health,avg_water_mm,survival_rate_pct,avg_optimal_days
+Aleatorio,100,-185.47,22.826000000000004,0.0,249.45,0.0,7.6
+Riego fijo,100,-18.47,72.648,19.28,319.95,28.000000000000004,27.16
+Riego por umbral,100,378.3,143.32,100.0,361.9,100.0,53.32
+Q-Learning,100,472.575,172.27,99.88,371.7,100.0,82.76
+SARSA,100,476.76300000000003,173.326,99.78,371.5,100.0,83.51

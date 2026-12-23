@@ -1,0 +1,7 @@
+algorithm,config_name,alpha,gamma,epsilon_min,epsilon_decay,agent_seed,episodes,avg_total_reward,avg_final_growth,avg_final_health,avg_water_mm,survival_rate_pct,avg_optimal_days
+q_learning,inicial,0.1,0.95,0.05,0.995,42,2000,474.28100000000006,172.50199999999998,99.94,369.4,100.0,82.83
+q_learning,alpha_alto,0.2,0.95,0.05,0.995,42,2000,457.41799999999995,168.83599999999998,99.54,387.3,100.0,79.22
+q_learning,gamma_alto_decay_lento,0.1,0.99,0.05,0.997,42,2000,403.74899999999997,152.37800000000004,100.0,361.45,100.0,64.23
+sarsa,inicial,0.1,0.95,0.05,0.995,42,2000,479.0,173.8,99.94,369.75,100.0,83.96
+sarsa,alpha_alto,0.2,0.95,0.05,0.995,42,2000,440.906,162.172,100.0,363.05,100.0,72.18
+sarsa,gamma_alto_decay_lento,0.1,0.99,0.05,0.997,42,2000,475.972,173.00400000000002,99.94,370.35,100.0,83.3
