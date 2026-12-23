@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+streamlit
+# Nota: Si se decide usar tkinter más adelante, viene incluido en la biblioteca estándar de Python.
